@@ -1,0 +1,6 @@
+{
+  "name": "Auto-saving Notes",
+  "description": "A simple note-taking application featuring auto-saving with Supabase and a debounced status display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
